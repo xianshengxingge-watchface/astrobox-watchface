@@ -1,0 +1,32 @@
+{
+  "item": {
+    "id": "979853987375",
+    "restype": "watchface",
+    "name": "交轨仪表",
+    "description": "朱红色时分盘与两枚小圆环交叠，白色和薄荷色弧线分别显示两项进度。长按表盘进入编辑，可为两个圆环分别选择步数、卡路里、锻炼时长、站立次数或电量。",
+    "preview": [
+      "media/01-亮屏.png",
+      "media/02-自定义双环.png",
+      "media/03-息屏.png"
+    ],
+    "icon": "media/图标.png",
+    "cover": "media/封面.png",
+    "author": [
+      {
+        "name": "xianshengxingge",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.6",
+      "file_name": "downloads/xmb10.bin",
+      "versionCode": 65542
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
