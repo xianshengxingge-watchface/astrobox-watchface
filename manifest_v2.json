@@ -24,6 +24,56 @@
       "version": "1.0.6",
       "file_name": "downloads/xmb10.bin",
       "versionCode": 65542
+    },
+    "xmrw5": {
+      "version": "1.0.5",
+      "file_name": "downloads/xmrw5.bin",
+      "versionCode": 65541
+    },
+    "xmb11": {
+      "version": "1.0.1",
+      "file_name": "downloads/xmb11.bin",
+      "versionCode": 65537
+    },
+    "xmb10p": {
+      "version": "1.0.1",
+      "file_name": "downloads/xmb10p.bin",
+      "versionCode": 65537
+    },
+    "xmrw6": {
+      "version": "1.0.1",
+      "file_name": "downloads/xmrw6.bin",
+      "versionCode": 65537
+    },
+    "xmb9p": {
+      "version": "1.0.1",
+      "file_name": "downloads/xmb9p.bin",
+      "versionCode": 65537
+    },
+    "xmws3": {
+      "version": "1.0.2",
+      "file_name": "downloads/xmws3.bin",
+      "versionCode": 65538
+    },
+    "xmws441": {
+      "version": "1.0.2",
+      "file_name": "downloads/xmws441.bin",
+      "versionCode": 65538
+    },
+    "xmws541": {
+      "version": "1.0.1",
+      "file_name": "downloads/xmws541.bin",
+      "versionCode": 65537
+    },
+    "xmws5": {
+      "version": "1.0.1",
+      "file_name": "downloads/xmws5.bin",
+      "versionCode": 65537
+    },
+    "xmb9": {
+      "version": "1.0.1",
+      "file_name": "downloads/xmb9.bin",
+      "versionCode": 65537
     }
   },
   "ext": {
